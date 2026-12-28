@@ -366,7 +366,7 @@ function HomePage() {
             {[
               ["/ratna-happy-beginnings.webp", "Indian bride and groom holding hands at their wedding"],
               ["/ratna-gallery-rings.png", "A couple holding hands with an engagement ring"],
-              // ["https://images.unsplash.com/photo-1529636798458-92182e662485?auto=format&fit=crop&w=900&q=80", "A couple celebrating their wedding"],
+              ["https://images.unsplash.com/photo-1529636798458-92182e662485?auto=format&fit=crop&w=900&q=80", "A couple celebrating their wedding"],
               ["/ratna-gallery-celebration.webp", "Indian bride and groom celebrating with family and friends"],
             ].map(([src, alt], index) => <div key={src} className={`rm-gallery-tile rm-gallery-tile-${index + 1}`}><img src={src} alt={alt} width={900} height={700} loading="lazy" /><span>Happy beginnings</span></div>)}
           </div>

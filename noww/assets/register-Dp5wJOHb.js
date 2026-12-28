@@ -1,0 +1,1 @@
+import{t as e,u as t}from"./ratna-app-BacpeM_v.js";var n=t(),r=()=>(0,n.jsx)(e,{page:`register`});export{r as component};

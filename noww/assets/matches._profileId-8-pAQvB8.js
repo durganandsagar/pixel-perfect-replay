@@ -1,0 +1,1 @@
+import{t as e,u as t}from"./ratna-app-BacpeM_v.js";import{t as n}from"./index-B88R75F9.js";var r=t();function i(){let{profileId:t}=n.useParams();return(0,r.jsx)(e,{page:`profile-detail`,profileId:t})}export{i as component};

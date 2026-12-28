@@ -1,0 +1,1 @@
+import{c as e,t,u as n}from"./ratna-app-BacpeM_v.js";import{o as r,s as i}from"./preload-helper-DvNLnv1i.js";import{n as a,r as o}from"./index-B88R75F9.js";function s(t){let n=e();return i(n.stores.location,r(t,n))}var c=n();function l(){let e=a.useSearch(),{pathname:n}=s();return n===`/matches`?(0,c.jsx)(t,{page:`matches`,filters:e}):(0,c.jsx)(o,{})}export{l as component};
